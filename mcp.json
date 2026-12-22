@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kittl": {
+      "type": "http",
+      "url": "https://mcp.kittl.com/mcp"
+    }
+  }
+}

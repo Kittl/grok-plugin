@@ -1,0 +1,35 @@
+{
+  "name": "kittl",
+  "displayName": "Kittl",
+  "version": "0.1.0",
+  "description": "Create and edit Kittl projects and presentations, start from templates, manage Brand Kits, render mockups, and generate AI images and videos.",
+  "author": {
+    "name": "Kittl"
+  },
+  "homepage": "https://www.kittl.com/mcp",
+  "repository": "https://github.com/Kittl/grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "kittl",
+    "design",
+    "graphic design",
+    "templates",
+    "presentations",
+    "mockups",
+    "brand kit",
+    "image generation",
+    "video generation",
+    "background removal",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "kittl",
+    "design",
+    "images",
+    "video",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
