@@ -24,9 +24,9 @@ Where your app supports it, results, project lists, and the image uploader appea
 
 ## Try it out
 
-- *"Show my recent Kittl projects"*
-- *"Find Kittl templates for a product launch post so I can pick one and customize it"*
-- *"Upload a product photo to Kittl and remove its background"*
+- *"Use Kittl to create a poster for our jazz night on Friday"*
+- *"Use Kittl to put this logo on a black hoodie and a tote bag"*
+- *"Use Kittl to turn my sketch into a clean vector logo"*
 
 ## Account and usage
 
