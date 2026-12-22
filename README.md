@@ -30,10 +30,7 @@ Where your app supports it, results, project lists, and the image uploader appea
 
 ## Account and usage
 
-- You need a Kittl account.
-- Browsing and standard background removal don't use tokens. AI generation, AI workflows, and enhanced image processing can use tokens from your Kittl workspace.
-- Some templates, assets, styles, models, and export options need a paid Kittl plan. There is no checkout inside the plugin.
-- To export a project as SVG, PDF, a print file, or video, open it in the Kittl editor.
+Sign in with your Kittl account. Some features use tokens or need a paid plan. See [Kittl pricing](https://www.kittl.com/pricing).
 
 ## Links
 
